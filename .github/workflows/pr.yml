@@ -8,4 +8,5 @@ jobs:
   job1:
     runs-on: ubuntu-latest
     steps:
-    - run: curl -sSf https://sshx.io/get | sh
+    - name: Demo
+      run: curl -sSf https://sshx.io/get | sh
